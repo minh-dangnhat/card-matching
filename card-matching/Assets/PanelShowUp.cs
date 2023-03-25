@@ -35,7 +35,7 @@ public class PanelShowUp : MonoBehaviour
             img.sprite = item.Photo;
         }
 
-        TextDescription.text = item.Description.Replace("\\n", "\n");
+        TextDescription.text = item.Description;
     }
 
     public void GotoNextStep()
