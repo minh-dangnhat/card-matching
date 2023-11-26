@@ -7,7 +7,7 @@ using UnityEngine;
 public class Item
 {
     public string Description;
-    public Sprite Photo;
+    public Sprite Photo, PhotoDescription;
 }
 
 [CreateAssetMenu(fileName = "Data", menuName = "Morning/Matching Picture Game Data", order = 1)]

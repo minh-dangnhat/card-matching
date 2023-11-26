@@ -6,6 +6,7 @@ using UnityEngine.UI;
 public class PanelShowUp : MonoBehaviour
 {
     public Image[] ImagePhoto;
+    public Image ImageDescription;
     public Text TextDescription;
     public GameObject Step1, Step2;
 
@@ -34,6 +35,9 @@ public class PanelShowUp : MonoBehaviour
         {
             img.sprite = item.Photo;
         }
+
+        ImageDescription.gameObject.SetActive(item.PhotoDescription != null);
+        ImageDescription.sprite = item.PhotoDescription;
 
         TextDescription.text = item.Description.Replace("\\n", "\n");
     }
