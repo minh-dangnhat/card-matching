@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 77e12503ecf6046eea3d11f9332f566c, type: 3}
+  m_Name: Data
+  m_EditorClassIdentifier: 
+  Items:
+  - Description: LC
+    Photo: {fileID: 21300000, guid: 4f2f75d70238941398f0c2752dc5bbf4, type: 3}
+    PhotoDescription: {fileID: 21300000, guid: 640f624224cf7441bada4f053538511b, type: 3}
+  - Description: PA
+    Photo: {fileID: 21300000, guid: 393f923d9360547b997b1342da4e4aa8, type: 3}
+    PhotoDescription: {fileID: 21300000, guid: 2390f8e3f030347faa1c847fab05c4a6, type: 3}
+  - Description: Pudge
+    Photo: {fileID: 21300000, guid: b123f355385704914963ba888e3f6d68, type: 3}
+    PhotoDescription: {fileID: 21300000, guid: 834ec6568267f4b3ebe9ec117a32f032, type: 3}
+  - Description: Sniper
+    Photo: {fileID: 21300000, guid: e9a10db3bd9b14941ad903fe50be84b0, type: 3}
+    PhotoDescription: {fileID: 21300000, guid: 15ef0065c95394f659c8cf1e238e803b, type: 3}
+  - Description: Techies
+    Photo: {fileID: 21300000, guid: 4f7813122b8f8452091989f15bde00f4, type: 3}
+    PhotoDescription: {fileID: 21300000, guid: 3d5ce86cb6f3b402a9d0a099993abc0f, type: 3}
+  - Description: Undying
+    Photo: {fileID: 21300000, guid: 22629a22cd8fa412ea7ea58e47f5fe74, type: 3}
+    PhotoDescription: {fileID: 21300000, guid: 8aa40e50943a24195972c0f7b8557f4e, type: 3}
+  - Description: Morphling
+    Photo: {fileID: 21300000, guid: a4e043fda837e4a038a62bba235e59c9, type: 3}
+    PhotoDescription: {fileID: 21300000, guid: 3c0eda73c52c94e0280c1ab72ed0f7b7, type: 3}

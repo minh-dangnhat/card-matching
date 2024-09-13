@@ -48,3 +48,9 @@ Thumbs.db
 *.mov
 *.wmv
 
+ti-2024-card-matching/Library
+ti-2024-card-matching/Temp
+ti-2024-card-matching/UserSettings
+ti-2024-card-matching/ProjectSettings
+card-matching-game.sln
+Assembly-CSharp.csproj
