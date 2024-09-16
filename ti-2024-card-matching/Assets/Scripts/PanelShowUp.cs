@@ -28,8 +28,8 @@ public class PanelShowUp : MonoBehaviour
     {
         IsShow = true;
         gameObject.SetActive(true);
-        Step1.SetActive(true);
-        Step2.SetActive(false);
+        Step1.SetActive(false);
+        Step2.SetActive(true);
 
         foreach(Image img in ImagePhoto)
         {

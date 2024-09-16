@@ -64,13 +64,13 @@ public class Cell : MonoBehaviour
 
         Sequence seq = DOTween.Sequence();
         OnBeginFlip.Invoke(this);
-        seq.Append(transform.DOScale(new Vector3(1.2f, 1.2f, 1.2f), 0.5f));
+        seq.Append(transform.DOScale(new Vector3(1.2f, 1.2f, 1.2f), 0.4f));
         seq.AppendCallback(() =>
         {
             Back.gameObject.SetActive(!IsRevealed);
             Front.gameObject.SetActive(IsRevealed);
         });
-        seq.Append(transform.DOScale(new Vector3(1, 1, 1), 0.5f));
+        seq.Append(transform.DOScale(new Vector3(1, 1, 1), 0.4f));
         seq.AppendCallback(() => {
             isFlipping = false;
             OnEndFlip.Invoke(this);
